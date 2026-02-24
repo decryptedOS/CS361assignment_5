@@ -1,0 +1,66 @@
+/* Additional custom styles for Word Bomb Game */
+
+html, body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+}
+
+/* Scrollbar styling for accessibility */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(80, 125, 188, 0.1);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--glaucous, #507dbc);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--ink-black, #04080f);
+}
+
+/* List styling */
+ul {
+  list-style-position: inside;
+}
+
+li {
+  margin-bottom: 0.5rem;
+}
+
+/* Link styling for accessibility */
+a {
+  color: var(--glaucous, #507dbc);
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 4px;
+}
+
+a:hover {
+  color: var(--ink-black, #04080f);
+}
+
+a:focus-visible {
+  outline: 3px solid var(--glaucous, #507dbc);
+  outline-offset: 2px;
+}
+
+/* Ensure interactive elements are large enough for touch */
+button {
+  min-height: 44px;
+  min-width: 44px;
+}
+
+/* Remove default gray box on active elements */
+input, button, textarea, select {
+  -webkit-tap-highlight-color: transparent;
+}
+
